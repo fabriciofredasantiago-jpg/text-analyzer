@@ -1,0 +1,3 @@
+Cerré el primer curso de Python for Everybody (University of Michigan). Lo que más me sirvió: entender cuándo usar try/except para que un programa no se rompa con inputs inesperados, y la diferencia conceptual entre break y continue dentro de loops.
+
+Próximo: estructuras de datos.
